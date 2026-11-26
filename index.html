@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hisham Khan · Python Automation Developer</title>
+  <meta name="description" content="Hisham Khan builds Python tools that automate video production: AI story and narration pipelines, computer-vision reframing, audio analysis and FFmpeg rendering.">
+  <meta property="og:title" content="Hisham Khan · Python Automation Developer">
+  <meta property="og:description" content="Python tools that turn ideas and raw clips into finished, upload-ready videos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hishamkhan1.github.io/">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#top" aria-label="Hisham Khan, home">
+        <span class="brand__mark">HK</span>
+        <span class="brand__name">Hisham Khan</span>
+      </a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav id="nav-links" class="nav__links" aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a class="btn btn--ghost btn--sm" href="https://github.com/HishamKhan1" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow"><span class="dot"></span> Python · AI · Computer vision · FFmpeg</p>
+          <h1>I build tools that turn <span class="grad">ideas and raw clips</span> into finished videos.</h1>
+          <p class="lead">
+            Hi, I'm Hisham. I write Python apps that automate video production end to end:
+            AI-written stories and narration, computer-vision framing, audio analysis,
+            and FFmpeg rendering. A human still approves everything before it goes live.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects">See my projects</a>
+            <a class="btn btn--ghost" href="https://github.com/HishamKhan1" target="_blank" rel="noopener">GitHub profile ↗</a>
+          </div>
+          <dl class="stats">
+            <div><dt>4</dt><dd>desktop apps</dd></div>
+            <div><dt>30k+</dt><dd>lines of Python</dd></div>
+            <div><dt>170+</dt><dd>automated tests</dd></div>
+          </dl>
+        </div>
+
+        <div class="terminal" aria-label="How my projects work">
+          <div class="terminal__bar">
+            <span></span><span></span><span></span>
+            <p>~/projects</p>
+          </div>
+          <pre class="terminal__body"><code><span class="t-prompt">$</span> ls
+<span class="t-dir">funnycomm-twitch-pipeline/</span>
+<span class="t-dir">anime-what-if-studio/</span>
+<span class="t-dir">youtube-automation-pipeline/</span>
+<span class="t-dir">streamer-shorts-studio/</span>
+
+<span class="t-prompt">$</span> cat how-i-build.txt
+<span class="t-key">idea</span> → <span class="t-key">script</span> → <span class="t-key">voice</span> → <span class="t-key">visuals</span>
+     → <span class="t-key">edit</span> → <span class="t-key">review</span> → <span class="t-key">publish</span>
+
+<span class="t-ok">✓</span> modular, tested, resumable
+<span class="t-ok">✓</span> cost caps on every paid API call
+<span class="t-ok">✓</span> nothing goes public without a human
+<span class="t-prompt">$</span> <span class="cursor" aria-hidden="true"></span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">Projects</p>
+          <h2>Things I've built</h2>
+          <p class="muted">Each of these is a working desktop app I use myself. Click through for the code, architecture and setup guide.</p>
+        </header>
+
+        <div class="projects">
+          <!-- FunnyComm -->
+          <article class="card card--feature reveal" style="--accent:#22c55e; --accent-2:#10b981">
+            <div class="card__media">
+              <img src="assets/funnycomm.png" alt="FunnyComm logo" width="96" height="96" loading="lazy">
+              <span class="badge">v0.8 · 86 tests</span>
+            </div>
+            <div class="card__body">
+              <h3>FunnyComm Twitch Pipeline</h3>
+              <p class="card__tagline">Finds the funniest Twitch moments and turns them into reviewed, ready-to-post YouTube Shorts and compilations.</p>
+              <ul class="card__points">
+                <li>Detects laughter, transcribes dialogue and reads stream chat to cut around the punchline</li>
+                <li>Face-aware vertical framing that A/B tests two looks, rendered at 1440×2560, 60 fps</li>
+                <li>Screens for nudity, slurs and music. Audio fingerprints block duplicate moments</li>
+                <li>Review queue, then YouTube Data API upload on a schedule after approval</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>Python</li><li>Twitch Helix API</li><li>YouTube Data API</li><li>OAuth 2.0</li><li>faster-whisper</li><li>OpenCV</li><li>ONNX</li><li>SQLite</li><li>Tkinter</li>
+              </ul>
+              <div class="card__links">
+                <a class="btn btn--sm btn--primary" href="https://github.com/HishamKhan1/funnycomm-twitch-pipeline" target="_blank" rel="noopener">View code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Anime What If -->
+          <article class="card reveal" style="--accent:#a855f7; --accent-2:#f97316">
+            <div class="card__media">
+              <img src="assets/anime-what-if-studio.png" alt="Anime What If Studio logo" width="96" height="96" loading="lazy">
+              <span class="badge">v0.3 · 24 tests</span>
+            </div>
+            <div class="card__body">
+              <h3>Anime What If Studio</h3>
+              <p class="card__tagline">A studio app that produces long-form narrated "What if…?" anime episodes, from story to upload package.</p>
+              <ul class="card__points">
+                <li>Story linter, AI artwork per shot and ElevenLabs narration</li>
+                <li>Smooth 60 FPS camera moves and an original score synthesized locally</li>
+                <li>Hard cost caps, approval before paid runs, and safe retries with resume</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>Python</li><li>OpenAI API</li><li>ElevenLabs</li><li>NumPy</li><li>FFmpeg</li><li>CustomTkinter</li><li>C#</li>
+              </ul>
+              <div class="card__links">
+                <a class="btn btn--sm btn--primary" href="https://github.com/HishamKhan1/anime-what-if-studio" target="_blank" rel="noopener">View code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- YouTube Automation -->
+          <article class="card reveal" style="--accent:#ef4444; --accent-2:#f97316">
+            <div class="card__media">
+              <img src="assets/youtube-automation-pipeline.svg" alt="YouTube Automation Pipeline icon" width="96" height="96" loading="lazy">
+              <span class="badge">CI · GitHub Actions</span>
+            </div>
+            <div class="card__body">
+              <h3>YouTube Automation Pipeline</h3>
+              <p class="card__tagline">A modular pipeline that generates complete long-form horror story videos for YouTube.</p>
+              <ul class="card__points">
+                <li>AI story ideation, quality scoring and revision</li>
+                <li>TTS narration with word-level subtitle alignment</li>
+                <li>FFmpeg rendering, ambience, transitions, titles and thumbnails</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>Python</li><li>OpenAI API</li><li>ElevenLabs</li><li>FFmpeg</li><li>Pillow</li><li>GitHub Actions</li>
+              </ul>
+              <div class="card__links">
+                <a class="btn btn--sm btn--primary" href="https://github.com/HishamKhan1/youtube-automation-pipeline" target="_blank" rel="noopener">View code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Streamer Shorts -->
+          <article class="card reveal" style="--accent:#22d3ee; --accent-2:#3b82f6">
+            <div class="card__media">
+              <img src="assets/streamer-shorts-studio.svg" alt="Streamer Shorts Studio icon" width="96" height="96" loading="lazy">
+              <span class="badge">v2.4.2 · offline</span>
+            </div>
+            <div class="card__body">
+              <h3>Streamer Shorts Studio</h3>
+              <p class="card__tagline">Turns landscape stream clips into 1080×1920 Shorts, choosing the right layout for every clip.</p>
+              <ul class="card__points">
+                <li>Finds webcams with face scans and edge-stability analysis</li>
+                <li>Green-screen keying, MediaPipe segmentation and a scene-aware moving crop</li>
+                <li>Archives originals only after a verified export</li>
+              </ul>
+              <ul class="tags" aria-label="Technologies">
+                <li>Python</li><li>OpenCV</li><li>MediaPipe</li><li>NumPy</li><li>FFmpeg</li><li>Tkinter</li>
+              </ul>
+              <div class="card__links">
+                <a class="btn btn--sm btn--primary" href="https://github.com/HishamKhan1/streamer-shorts-studio" target="_blank" rel="noopener">View code ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--alt" id="skills">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">Skills</p>
+          <h2>What I work with</h2>
+        </header>
+        <div class="skills">
+          <div class="skill reveal">
+            <h3><span class="skill__icon" aria-hidden="true">{ }</span>Languages</h3>
+            <ul class="tags"><li>Python</li><li>JavaScript</li><li>HTML &amp; CSS</li><li>C#</li><li>PowerShell</li><li>Batch</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3><span class="skill__icon" aria-hidden="true">▶</span>Video &amp; audio</h3>
+            <ul class="tags"><li>FFmpeg</li><li>OpenCV</li><li>MediaPipe</li><li>faster-whisper</li><li>sherpa-onnx</li><li>Pillow</li><li>NumPy</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3><span class="skill__icon" aria-hidden="true">✦</span>AI &amp; APIs</h3>
+            <ul class="tags"><li>OpenAI API</li><li>ElevenLabs</li><li>YouTube Data API</li><li>Twitch Helix API</li><li>OAuth 2.0</li><li>REST</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3><span class="skill__icon" aria-hidden="true">⚙</span>Engineering</h3>
+            <ul class="tags"><li>Tkinter / CustomTkinter</li><li>SQLite</li><li>unittest</li><li>GitHub Actions</li><li>Git</li><li>Windows automation</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap about">
+        <div class="about__photo reveal" aria-hidden="true">
+          <div class="monogram">HK</div>
+        </div>
+        <div class="about__text reveal">
+          <p class="kicker">About</p>
+          <h2>Automating the boring parts of making videos</h2>
+          <p>
+            I like building software that does real work. My projects take a raw idea or a pile of stream clips
+            and handle the whole production line: writing, narration, picture, framing, captions, thumbnails and the upload package.
+          </p>
+          <p>
+            I care just as much about the unglamorous parts: hard cost limits on paid APIs, retries that never double-bill,
+            resumable runs, test suites, and a human review step before anything is published.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="https://github.com/HishamKhan1" target="_blank" rel="noopener">Follow me on GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>© <span id="year">2026</span> Hisham Khan</p>
+      <p><a href="https://github.com/HishamKhan1" target="_blank" rel="noopener">github.com/HishamKhan1</a> · <a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

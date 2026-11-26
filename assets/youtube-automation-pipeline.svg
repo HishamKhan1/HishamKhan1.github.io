@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="YouTube Automation Pipeline icon">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7f1d1d"/>
+      <stop offset="1" stop-color="#1c0a0a"/>
+    </linearGradient>
+    <radialGradient id="m" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fecaca"/>
+      <stop offset="1" stop-color="#f87171"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#g)"/>
+  <circle cx="184" cy="72" r="30" fill="url(#m)"/>
+  <circle cx="198" cy="62" r="28" fill="#4a1010"/>
+  <path d="M40 200c18-26 34-26 52 0s34 26 52 0 34-26 52 0" stroke="#ef4444" stroke-width="8" fill="none" stroke-linecap="round" opacity=".55"/>
+  <rect x="56" y="88" width="112" height="76" rx="20" fill="#ef4444"/>
+  <path d="M100 106v40l34-20z" fill="#fff"/>
+</svg>
