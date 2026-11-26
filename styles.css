@@ -191,6 +191,21 @@ p { margin: 0 0 1em; }
 .data-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
 .data-card p:last-child { margin: 0; font-size: 15px; color: var(--muted); }
 
+/* ---------- Role fit ---------- */
+.fit { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.fit-card {
+  display: flex; flex-direction: column; padding: 30px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+}
+.fit-card h3 { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 700; margin-bottom: 20px; }
+.fit-list { margin: 0 0 24px; padding: 0; list-style: none; font-size: 15px; color: var(--muted); }
+.fit-list li { position: relative; padding-left: 26px; margin-bottom: 12px; }
+.fit-list li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--green); font-weight: 700; }
+.fit-list strong { color: var(--text); font-weight: 600; }
+.fit-link { margin-top: auto; color: var(--cyan); font-size: 15px; font-weight: 600; text-decoration: none; }
+.fit-link:hover { text-decoration: underline; }
+.card__roles { margin: 0 0 6px; font: 600 11.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--faint); }
+
 /* ---------- Belief callout ---------- */
 .belief {
   position: relative; margin: 24px 0 0; padding: 34px 36px 34px 42px; overflow: hidden;
@@ -334,6 +349,7 @@ p { margin: 0 0 1em; }
   .hero__grid { grid-template-columns: 1fr; gap: 44px; }
   .section { padding: 80px 0; }
   .about { grid-template-columns: 1fr; gap: 28px; }
+  .fit { grid-template-columns: 1fr; }
 }
 @media (max-width: 680px) {
   body { font-size: 16px; }
@@ -345,6 +361,9 @@ p { margin: 0 0 1em; }
   .stats { gap: 28px; }
   .terminal__body { font-size: 12.5px; padding: 18px; }
   .belief { padding: 26px 22px 26px 28px; }
+  .fit-card { padding: 24px 20px; }
+  .eyebrow { border-radius: 14px; padding: 8px 14px; line-height: 1.45; }
+  .dot { flex: none; }
 }
 
 /* Mobile menu: kicks in before the five nav links get crowded */

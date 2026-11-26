@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hisham Khan · Data Science Portfolio</title>
-  <meta name="description" content="Hisham Khan's data science portfolio: Python pipelines that use machine learning models for speech, audio and vision, plus clustering, ranking models, layout A/B tests and SQLite analytics. His comedy channel reached 3.1M views in 2025.">
-  <meta property="og:title" content="Hisham Khan · Data Science Portfolio">
-  <meta property="og:description" content="Data science and ML pipelines that find the moments people want to watch. 3.1M channel views in 2025.">
+  <title>Hisham Khan · Data Science &amp; Computer Science Portfolio</title>
+  <meta name="description" content="Hisham Khan is applying for data science and computer science internships and jobs. Portfolio: Python ML pipelines for speech, audio and vision, clustering and ranking models, A/B tests, SQL, 170+ automated tests and CI. His comedy channel reached 3.1M views in 2025.">
+  <meta property="og:title" content="Hisham Khan · Data Science &amp; Computer Science Portfolio">
+  <meta property="og:description" content="Open to data science and computer science internships and jobs. ML pipelines, tested Python apps and a 3.1M-view channel.">
   <meta property="og:image" content="https://hishamkhan1.github.io/assets/results/funnycom-2025-youtube-studio.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hishamkhan1.github.io/">
@@ -31,6 +31,7 @@
         <span></span><span></span>
       </button>
       <nav id="nav-links" class="nav__links" aria-label="Main">
+        <a href="#fit">Role fit</a>
         <a href="#results">Results</a>
         <a href="#data">Data science</a>
         <a href="#projects">Projects</a>
@@ -50,16 +51,17 @@
       <div class="hero__glow" aria-hidden="true"></div>
       <div class="wrap hero__grid">
         <div class="hero__text">
-          <p class="eyebrow"><span class="dot"></span> Data science · Machine learning · Python · Computer vision</p>
+          <p class="eyebrow"><span class="dot"></span> Open to data science &amp; computer science internships and jobs</p>
           <h1>I use <span class="grad">data science and ML</span> to find the moments people want to watch.</h1>
           <p class="lead">
-            Hi, I'm Hisham. I build end-to-end data science pipelines in Python: ML models pull signals out of
-            raw audio, video and chat, a scoring model ranks what's worth making, and YouTube data measures how it did.
+            Hi, I'm Hisham. I build end-to-end data science pipelines and the tested Python apps that run them:
+            ML models pull signals out of raw audio, video and chat, a scoring model ranks what's worth making,
+            and YouTube data measures how it did.
             My comedy channel, Funnycom, reached 3.1M views in 2025.
           </p>
           <div class="hero__cta">
             <a class="btn btn--primary" href="#results">See the results</a>
-            <a class="btn btn--ghost" href="#projects">Browse projects</a>
+            <a class="btn btn--ghost" href="#fit">What I bring</a>
           </div>
           <dl class="stats">
             <div><dt>3.1M</dt><dd>channel views, 2025</dd></div>
@@ -88,8 +90,43 @@
       </div>
     </section>
 
+    <!-- ROLE FIT -->
+    <section class="section section--alt" id="fit">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">What I bring</p>
+          <h2>Ready for data science and computer science roles</h2>
+          <p class="muted">I'm applying for data science and computer science internships and jobs. Here's what I'd bring to each, with the evidence in public code.</p>
+        </header>
+        <div class="fit">
+          <article class="fit-card reveal">
+            <h3><span class="skill__icon" aria-hidden="true">∑</span>Data science</h3>
+            <ul class="fit-list">
+              <li><strong>Applied ML:</strong> five models for speech, audio, faces, on-screen text and safety, running locally on CPU</li>
+              <li><strong>Feature engineering</strong> on raw audio, video and chat signals</li>
+              <li><strong>Clustering and ranking:</strong> a scoring model adjusted by keep and skip decisions from my review queue</li>
+              <li><strong>Experiments and KPIs:</strong> a layout A/B test, plus analysis of a 3.1M-view channel</li>
+              <li><strong>SQL and data modeling:</strong> an 8-table SQLite schema with an event log</li>
+            </ul>
+            <a class="fit-link" href="#data">See the data science work →</a>
+          </article>
+          <article class="fit-card reveal">
+            <h3><span class="skill__icon" aria-hidden="true">{ }</span>Computer science &amp; software engineering</h3>
+            <ul class="fit-list">
+              <li><strong>17,000+ lines of Python</strong> across three working desktop apps</li>
+              <li><strong>Testing and CI:</strong> 170+ automated tests, and GitHub Actions on the YouTube pipeline</li>
+              <li><strong>APIs and auth:</strong> YouTube Data API, Twitch Helix API and OAuth 2.0</li>
+              <li><strong>Concurrency:</strong> background worker threads keep the apps responsive during long jobs</li>
+              <li><strong>Reliability:</strong> resumable runs, verified file moves and retries that never double-bill</li>
+            </ul>
+            <a class="fit-link" href="#projects">See the projects →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- RESULTS -->
-    <section class="section section--alt" id="results">
+    <section class="section" id="results">
       <div class="wrap">
         <header class="section__head reveal">
           <p class="kicker">Proven results</p>
@@ -148,7 +185,7 @@
     </section>
 
     <!-- DATA -->
-    <section class="section" id="data">
+    <section class="section section--alt" id="data">
       <div class="wrap">
         <header class="section__head reveal">
           <p class="kicker">Data science in practice</p>
@@ -191,7 +228,7 @@
     </section>
 
     <!-- PROJECTS -->
-    <section class="section section--alt" id="projects">
+    <section class="section" id="projects">
       <div class="wrap">
         <header class="section__head reveal">
           <p class="kicker">Projects</p>
@@ -207,6 +244,7 @@
               <span class="badge">v0.8 · 86 tests</span>
             </div>
             <div class="card__body">
+              <p class="card__roles">Data science · Machine learning · Software engineering</p>
               <h3>FunnyComm Twitch Pipeline</h3>
               <p class="card__tagline">Finds the funniest Twitch moments and turns them into reviewed, ready-to-post YouTube Shorts and compilations.</p>
               <ul class="card__points">
@@ -231,6 +269,7 @@
               <span class="badge">v0.3 · 24 tests</span>
             </div>
             <div class="card__body">
+              <p class="card__roles">Software engineering · Generative AI</p>
               <h3>Anime What If Studio</h3>
               <p class="card__tagline">A studio app that produces long-form narrated "What if…?" anime episodes, from story to upload package.</p>
               <ul class="card__points">
@@ -254,6 +293,7 @@
               <span class="badge">CI · GitHub Actions</span>
             </div>
             <div class="card__body">
+              <p class="card__roles">Software engineering · CI · Generative AI</p>
               <h3>YouTube Automation Pipeline</h3>
               <p class="card__tagline">A modular pipeline that generates complete long-form horror story videos for YouTube.</p>
               <ul class="card__points">
@@ -277,6 +317,7 @@
               <span class="badge">v2.4.2 · offline</span>
             </div>
             <div class="card__body">
+              <p class="card__roles">Computer vision · Software engineering</p>
               <h3>Streamer Shorts Studio</h3>
               <p class="card__tagline">Turns landscape stream clips into 1080×1920 Shorts, choosing the right layout for every clip.</p>
               <ul class="card__points">
@@ -297,7 +338,7 @@
     </section>
 
     <!-- HOW I BUILD -->
-    <section class="section" id="how">
+    <section class="section section--alt" id="how">
       <div class="wrap">
         <header class="section__head reveal">
           <p class="kicker">How I build</p>
@@ -332,7 +373,7 @@
     </section>
 
     <!-- SKILLS -->
-    <section class="section section--alt" id="skills">
+    <section class="section" id="skills">
       <div class="wrap">
         <header class="section__head reveal">
           <p class="kicker">Skills</p>
@@ -343,6 +384,10 @@
             <h3><span class="skill__icon" aria-hidden="true">∑</span>Data science &amp; ML</h3>
             <ul class="tags"><li>Python</li><li>NumPy</li><li>ML inference (ONNX)</li><li>Feature engineering</li><li>Clustering</li><li>Ranking &amp; scoring</li><li>A/B testing</li><li>Signal processing</li><li>Computer vision</li></ul>
           </div>
+          <div class="skill skill--lead reveal">
+            <h3><span class="skill__icon" aria-hidden="true">{ }</span>Software &amp; CS</h3>
+            <ul class="tags"><li>Python</li><li>SQL</li><li>C#</li><li>JavaScript</li><li>HTML &amp; CSS</li><li>PowerShell</li><li>Git</li><li>unittest</li><li>GitHub Actions (CI)</li><li>OAuth 2.0</li><li>API integration</li><li>Multithreading</li><li>Desktop GUIs</li></ul>
+          </div>
           <div class="skill reveal">
             <h3><span class="skill__icon" aria-hidden="true">↗</span>Data &amp; analytics</h3>
             <ul class="tags"><li>SQL / SQLite</li><li>Data modeling</li><li>YouTube Studio analytics</li><li>KPI tracking</li><li>Cost analytics</li></ul>
@@ -351,16 +396,12 @@
             <h3><span class="skill__icon" aria-hidden="true">✦</span>Models &amp; media</h3>
             <ul class="tags"><li>faster-whisper</li><li>sherpa-onnx</li><li>OpenCV</li><li>MediaPipe</li><li>OpenAI API</li><li>ElevenLabs</li><li>FFmpeg</li></ul>
           </div>
-          <div class="skill reveal">
-            <h3><span class="skill__icon" aria-hidden="true">⚙</span>Languages &amp; tools</h3>
-            <ul class="tags"><li>SQL</li><li>JavaScript</li><li>C#</li><li>PowerShell</li><li>YouTube Data API</li><li>Twitch Helix API</li><li>unittest</li><li>GitHub Actions</li><li>Git</li></ul>
-          </div>
         </div>
       </div>
     </section>
 
     <!-- ABOUT -->
-    <section class="section" id="about">
+    <section class="section section--alt" id="about">
       <div class="wrap about">
         <div class="about__photo reveal" aria-hidden="true">
           <div class="monogram">HK</div>
@@ -380,8 +421,13 @@
             API call. They keep the unglamorous safeguards too: hard cost limits, retries that never double-bill, test suites,
             and a human review before anything is published.
           </p>
+          <p>
+            I'm now applying for <strong>data science and computer science internships and jobs</strong>.
+            If your team works with data, machine learning or production software, I'd love to talk.
+          </p>
           <div class="hero__cta">
-            <a class="btn btn--primary" href="https://github.com/HishamKhan1" target="_blank" rel="noopener">Follow me on GitHub ↗</a>
+            <a class="btn btn--primary" href="https://github.com/HishamKhan1" target="_blank" rel="noopener">See my GitHub ↗</a>
+            <a class="btn btn--ghost" href="#projects">Browse projects</a>
           </div>
         </div>
       </div>
