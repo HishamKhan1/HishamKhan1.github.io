@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hisham Khan · Python Automation Developer</title>
-  <meta name="description" content="Hisham Khan builds Python tools that automate video production: AI story and narration pipelines, computer-vision reframing, audio analysis and FFmpeg rendering.">
-  <meta property="og:title" content="Hisham Khan · Python Automation Developer">
-  <meta property="og:description" content="Python tools that turn ideas and raw clips into finished, upload-ready videos.">
+  <title>Hisham Khan · Data-Driven Automation Developer</title>
+  <meta name="description" content="Hisham Khan builds data-driven Python pipelines for video: SQLite tracking, YouTube view analytics, A/B-tested formats, ranking models and cost analytics. His comedy channel reached 3.1M views in 2025.">
+  <meta property="og:title" content="Hisham Khan · Data-Driven Automation Developer">
+  <meta property="og:description" content="Data-driven Python pipelines that turn raw clips into videos people watch. 3.1M channel views in 2025.">
+  <meta property="og:image" content="https://hishamkhan1.github.io/assets/results/funnycom-2025-youtube-studio.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hishamkhan1.github.io/">
   <meta name="theme-color" content="#0b0d12">
@@ -18,7 +19,7 @@
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <a class="skip" href="#projects">Skip to projects</a>
+  <a class="skip" href="#results">Skip to results</a>
 
   <header class="nav" id="top">
     <div class="wrap nav__inner">
@@ -30,6 +31,8 @@
         <span></span><span></span>
       </button>
       <nav id="nav-links" class="nav__links" aria-label="Main">
+        <a href="#results">Results</a>
+        <a href="#data">Data</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#about">About</a>
@@ -47,49 +50,149 @@
       <div class="hero__glow" aria-hidden="true"></div>
       <div class="wrap hero__grid">
         <div class="hero__text">
-          <p class="eyebrow"><span class="dot"></span> Python · AI · Computer vision · FFmpeg</p>
-          <h1>I build tools that turn <span class="grad">ideas and raw clips</span> into finished videos.</h1>
+          <p class="eyebrow"><span class="dot"></span> Python · Data analytics · Automation · Computer vision</p>
+          <h1>I build <span class="grad">data-driven pipelines</span> that turn raw clips into videos people watch.</h1>
           <p class="lead">
-            Hi, I'm Hisham. I write Python apps that automate video production end to end:
-            AI-written stories and narration, computer-vision framing, audio analysis,
-            and FFmpeg rendering. A human still approves everything before it goes live.
+            Hi, I'm Hisham. I write Python tools that automate video production and measure what works:
+            SQLite tracking, YouTube view analytics, A/B-tested formats, ranking models and cost analytics.
+            My comedy channel, Funnycom, reached 3.1M views in 2025.
           </p>
           <div class="hero__cta">
-            <a class="btn btn--primary" href="#projects">See my projects</a>
-            <a class="btn btn--ghost" href="https://github.com/HishamKhan1" target="_blank" rel="noopener">GitHub profile ↗</a>
+            <a class="btn btn--primary" href="#results">See the results</a>
+            <a class="btn btn--ghost" href="#projects">Browse projects</a>
           </div>
           <dl class="stats">
-            <div><dt>4</dt><dd>desktop apps</dd></div>
-            <div><dt>30k+</dt><dd>lines of Python</dd></div>
+            <div><dt>3.1M</dt><dd>channel views, 2025</dd></div>
+            <div><dt>558K</dt><dd>hours watched</dd></div>
             <div><dt>170+</dt><dd>automated tests</dd></div>
           </dl>
         </div>
 
-        <div class="terminal" aria-label="How my projects work">
+        <div class="terminal" aria-label="How my pipelines work">
           <div class="terminal__bar">
             <span></span><span></span><span></span>
-            <p>~/projects</p>
+            <p>~/funnycomm</p>
           </div>
-          <pre class="terminal__body"><code><span class="t-prompt">$</span> ls
-<span class="t-dir">funnycomm-twitch-pipeline/</span>
-<span class="t-dir">anime-what-if-studio/</span>
-<span class="t-dir">youtube-automation-pipeline/</span>
-<span class="t-dir">streamer-shorts-studio/</span>
+          <pre class="terminal__body"><code><span class="t-prompt">$</span> sqlite3 pipeline.db .tables
+<span class="t-dir">clip_index  clip_skip  event  existing_video</span>
+<span class="t-dir">kv  production  source  usage</span>
 
 <span class="t-prompt">$</span> cat how-i-build.txt
-<span class="t-key">idea</span> → <span class="t-key">script</span> → <span class="t-key">voice</span> → <span class="t-key">visuals</span>
-     → <span class="t-key">edit</span> → <span class="t-key">review</span> → <span class="t-key">publish</span>
+<span class="t-key">collect</span> → <span class="t-key">analyze</span> → <span class="t-key">rank</span> → <span class="t-key">edit</span>
+   → <span class="t-key">review</span> → <span class="t-key">publish</span> → <span class="t-key">measure</span> ↺
 
-<span class="t-ok">✓</span> modular, tested, resumable
-<span class="t-ok">✓</span> cost caps on every paid API call
-<span class="t-ok">✓</span> nothing goes public without a human
+<span class="t-ok">✓</span> every clip, upload and event logged
+<span class="t-ok">✓</span> views tracked, formats A/B tested
+<span class="t-ok">✓</span> cost analytics + caps on paid APIs
 <span class="t-prompt">$</span> <span class="cursor" aria-hidden="true"></span></code></pre>
         </div>
       </div>
     </section>
 
+    <!-- RESULTS -->
+    <section class="section section--alt" id="results">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">Proven results</p>
+          <h2>Real audience numbers</h2>
+          <p class="muted">Funnycom is the comedy channel I run. These are its YouTube Studio numbers for Jan 1 – Dec 31, 2025. FunnyComm automates the clip-to-Short workflow behind it.</p>
+        </header>
+
+        <dl class="kpis reveal" aria-label="Funnycom channel, 2025">
+          <div class="kpi">
+            <dt>Views</dt>
+            <dd class="kpi__value">3.1M</dd>
+            <dd class="kpi__note">Jan–Dec 2025</dd>
+          </div>
+          <div class="kpi">
+            <dt>Watch time (hours)</dt>
+            <dd class="kpi__value">558.1K</dd>
+            <dd class="kpi__note">Jan–Dec 2025</dd>
+          </div>
+          <div class="kpi">
+            <dt>Subscribers gained</dt>
+            <dd class="kpi__value">+4.9K</dd>
+            <dd class="kpi__note">Jan–Dec 2025</dd>
+          </div>
+          <div class="kpi">
+            <dt>Estimated revenue</dt>
+            <dd class="kpi__value">$6.6K</dd>
+            <dd class="kpi__note">Jan–Dec 2025</dd>
+          </div>
+        </dl>
+
+        <div class="results">
+          <figure class="shot reveal">
+            <a href="assets/results/funnycom-2025-youtube-studio.png" target="_blank" rel="noopener" aria-label="Open the full-size YouTube Studio screenshot">
+              <img src="assets/results/funnycom-2025-youtube-studio.png" width="1343" height="849" loading="lazy"
+                   alt="YouTube Studio Insights for the Funnycom channel, 2025: 3.1M views, 558.1K watch hours, +4.9K subscribers, $6.6K estimated revenue. The daily views chart is near zero until spring, then shows spikes of about 30K to 87K views.">
+            </a>
+            <figcaption>YouTube Studio › Insights › 2025, Funnycom channel. The videos behind these numbers have since been set to private. <a href="assets/results/funnycom-2025-youtube-studio.png" target="_blank" rel="noopener">View full size ↗</a></figcaption>
+          </figure>
+
+          <aside class="read reveal" aria-labelledby="read-title">
+            <h3 id="read-title">My read on the data</h3>
+            <dl class="derived">
+              <div><dt>≈10.8 min</dt><dd>watched per view<br><span>558.1K h ÷ 3.1M views</span></dd></div>
+              <div><dt>≈$2.13</dt><dd>earned per 1,000 views<br><span>$6.6K ÷ 3.1M views</span></dd></div>
+              <div><dt>≈1.6</dt><dd>new subscribers per 1,000 views<br><span>4.9K ÷ 3.1M views</span></dd></div>
+              <div><dt>~87K</dt><dd>views on the best single day<br><span>from the daily chart</span></dd></div>
+            </dl>
+            <p>
+              <strong>Growth was breakout-driven.</strong> Views were close to zero until spring. After that, a handful
+              of days at 30K–87K views carried the year, with a much lower baseline in between.
+              Posting more consistently raises that baseline, and consistent output is exactly what FunnyComm automates.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- DATA -->
+    <section class="section" id="data">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">How I use data</p>
+          <h2>Pipelines that measure and learn</h2>
+          <p class="muted">The analytics built into my tools: not just making videos, but deciding which ones to make and checking how they did.</p>
+        </header>
+        <div class="data-grid">
+          <article class="data-card reveal">
+            <p class="data-card__tag">FunnyComm · signal detection</p>
+            <h3>Crowd-signal moments</h3>
+            <p>A 180-day local index of public clip metadata. When different viewers clip the same seconds of a stream, that cluster outranks one clip with lots of views.</p>
+          </article>
+          <article class="data-card reveal">
+            <p class="data-card__tag">FunnyComm · YouTube Data API</p>
+            <h3>A/B-tested formats</h3>
+            <p>Two Short layouts take turns. The app pulls view counts for every upload and reports how many of each were made and their average views once public.</p>
+          </article>
+          <article class="data-card reveal">
+            <p class="data-card__tag">FunnyComm · ranking model</p>
+            <h3>Learned preferences</h3>
+            <p>Keep and skip rates by category and streamer from the review queue adjust every clip's ranking score. Manual star ratings always win.</p>
+          </article>
+          <article class="data-card reveal">
+            <p class="data-card__tag">FunnyComm · SQLite</p>
+            <h3>Production database</h3>
+            <p>8 tables covering sources, productions, usage, skips, a clip index and an event log, with automatic backups and copy-then-verify file handling.</p>
+          </article>
+          <article class="data-card reveal">
+            <p class="data-card__tag">FunnyComm · deduplication</p>
+            <h3>Duplicate detection</h3>
+            <p>Audio fingerprints and SHA-256 hashes recognise the same moment even after re-encoding, cropping or re-clipping, so nothing is posted twice.</p>
+          </article>
+          <article class="data-card reveal">
+            <p class="data-card__tag">YouTube pipeline · Anime studio</p>
+            <h3>Cost analytics</h3>
+            <p>Per-model pricing logged for every OpenAI text, image and transcription call, plus free pre-run estimates and hard spend caps before any paid run.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- PROJECTS -->
-    <section class="section" id="projects">
+    <section class="section section--alt" id="projects">
       <div class="wrap">
         <header class="section__head reveal">
           <p class="kicker">Projects</p>
@@ -108,10 +211,10 @@
               <h3>FunnyComm Twitch Pipeline</h3>
               <p class="card__tagline">Finds the funniest Twitch moments and turns them into reviewed, ready-to-post YouTube Shorts and compilations.</p>
               <ul class="card__points">
-                <li>Detects laughter, transcribes dialogue and reads stream chat to cut around the punchline</li>
-                <li>Face-aware vertical framing that A/B tests two looks, rendered at 1440×2560, 60 fps</li>
-                <li>Screens for nudity, slurs and music. Audio fingerprints block duplicate moments</li>
-                <li>Review queue, then YouTube Data API upload on a schedule after approval</li>
+                <li>Ranks clips with crowd signals, laughter detection, transcripts and stream-chat reading</li>
+                <li>A/B tests two Short layouts and tracks each upload's views through the YouTube Data API</li>
+                <li>Learns from review decisions. SQLite history plus audio fingerprints block duplicate moments</li>
+                <li>Safety screening and a review queue, then scheduled upload after approval</li>
               </ul>
               <ul class="tags" aria-label="Technologies">
                 <li>Python</li><li>Twitch Helix API</li><li>YouTube Data API</li><li>OAuth 2.0</li><li>faster-whisper</li><li>OpenCV</li><li>ONNX</li><li>SQLite</li><li>Tkinter</li>
@@ -156,8 +259,8 @@
               <p class="card__tagline">A modular pipeline that generates complete long-form horror story videos for YouTube.</p>
               <ul class="card__points">
                 <li>AI story ideation, quality scoring and revision</li>
-                <li>TTS narration with word-level subtitle alignment</li>
-                <li>FFmpeg rendering, ambience, transitions, titles and thumbnails</li>
+                <li>API cost tracking with per-model pricing for every OpenAI call</li>
+                <li>TTS narration, word-aligned subtitles, FFmpeg rendering and thumbnails</li>
               </ul>
               <ul class="tags" aria-label="Technologies">
                 <li>Python</li><li>OpenAI API</li><li>ElevenLabs</li><li>FFmpeg</li><li>Pillow</li><li>GitHub Actions</li>
@@ -195,49 +298,51 @@
     </section>
 
     <!-- SKILLS -->
-    <section class="section section--alt" id="skills">
+    <section class="section" id="skills">
       <div class="wrap">
         <header class="section__head reveal">
           <p class="kicker">Skills</p>
           <h2>What I work with</h2>
         </header>
         <div class="skills">
+          <div class="skill skill--lead reveal">
+            <h3><span class="skill__icon" aria-hidden="true">∑</span>Data &amp; analytics</h3>
+            <ul class="tags"><li>SQL / SQLite</li><li>YouTube Studio analytics</li><li>KPI tracking</li><li>A/B testing</li><li>Ranking &amp; scoring</li><li>Cost analytics</li><li>Data modeling</li><li>NumPy</li></ul>
+          </div>
           <div class="skill reveal">
             <h3><span class="skill__icon" aria-hidden="true">{ }</span>Languages</h3>
-            <ul class="tags"><li>Python</li><li>JavaScript</li><li>HTML &amp; CSS</li><li>C#</li><li>PowerShell</li><li>Batch</li></ul>
+            <ul class="tags"><li>Python</li><li>SQL</li><li>JavaScript</li><li>HTML &amp; CSS</li><li>C#</li><li>PowerShell</li></ul>
           </div>
           <div class="skill reveal">
-            <h3><span class="skill__icon" aria-hidden="true">▶</span>Video &amp; audio</h3>
-            <ul class="tags"><li>FFmpeg</li><li>OpenCV</li><li>MediaPipe</li><li>faster-whisper</li><li>sherpa-onnx</li><li>Pillow</li><li>NumPy</li></ul>
+            <h3><span class="skill__icon" aria-hidden="true">✦</span>AI, video &amp; audio</h3>
+            <ul class="tags"><li>OpenAI API</li><li>ElevenLabs</li><li>FFmpeg</li><li>OpenCV</li><li>MediaPipe</li><li>faster-whisper</li><li>sherpa-onnx</li></ul>
           </div>
           <div class="skill reveal">
-            <h3><span class="skill__icon" aria-hidden="true">✦</span>AI &amp; APIs</h3>
-            <ul class="tags"><li>OpenAI API</li><li>ElevenLabs</li><li>YouTube Data API</li><li>Twitch Helix API</li><li>OAuth 2.0</li><li>REST</li></ul>
-          </div>
-          <div class="skill reveal">
-            <h3><span class="skill__icon" aria-hidden="true">⚙</span>Engineering</h3>
-            <ul class="tags"><li>Tkinter / CustomTkinter</li><li>SQLite</li><li>unittest</li><li>GitHub Actions</li><li>Git</li><li>Windows automation</li></ul>
+            <h3><span class="skill__icon" aria-hidden="true">⚙</span>APIs &amp; engineering</h3>
+            <ul class="tags"><li>YouTube Data API</li><li>Twitch Helix API</li><li>OAuth 2.0</li><li>Tkinter</li><li>unittest</li><li>GitHub Actions</li><li>Git</li></ul>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ABOUT -->
-    <section class="section" id="about">
+    <section class="section section--alt" id="about">
       <div class="wrap about">
         <div class="about__photo reveal" aria-hidden="true">
           <div class="monogram">HK</div>
         </div>
         <div class="about__text reveal">
           <p class="kicker">About</p>
-          <h2>Automating the boring parts of making videos</h2>
+          <h2>Data first, then automation</h2>
           <p>
-            I like building software that does real work. My projects take a raw idea or a pile of stream clips
-            and handle the whole production line: writing, narration, picture, framing, captions, thumbnails and the upload package.
+            I run Funnycom, a comedy channel that reached 3.1M views and 558K hours of watch time in 2025.
+            Reading its analytics showed me where growth comes from: a few breakout videos, and a baseline that only rises
+            with consistent output. So I build tools that produce that output and measure every step of it.
           </p>
           <p>
-            I care just as much about the unglamorous parts: hard cost limits on paid APIs, retries that never double-bill,
-            resumable runs, test suites, and a human review step before anything is published.
+            My pipelines log every clip, upload and API call to a database, track views, A/B test formats and learn from
+            review decisions. They also keep the unglamorous safeguards: hard cost limits, retries that never double-bill,
+            resumable runs, test suites, and a human review before anything is published.
           </p>
           <div class="hero__cta">
             <a class="btn btn--primary" href="https://github.com/HishamKhan1" target="_blank" rel="noopener">Follow me on GitHub ↗</a>
