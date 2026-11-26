@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hisham Khan · Data-Driven Automation Developer</title>
-  <meta name="description" content="Hisham Khan builds data-driven Python pipelines for video: SQLite tracking, YouTube view analytics, A/B-tested formats, ranking models and cost analytics. His comedy channel reached 3.1M views in 2025.">
-  <meta property="og:title" content="Hisham Khan · Data-Driven Automation Developer">
-  <meta property="og:description" content="Data-driven Python pipelines that turn raw clips into videos people watch. 3.1M channel views in 2025.">
+  <title>Hisham Khan · Data Science Portfolio</title>
+  <meta name="description" content="Hisham Khan's data science portfolio: Python pipelines that use machine learning models for speech, audio and vision, plus clustering, ranking models, layout A/B tests and SQLite analytics. His comedy channel reached 3.1M views in 2025.">
+  <meta property="og:title" content="Hisham Khan · Data Science Portfolio">
+  <meta property="og:description" content="Data science and ML pipelines that find the moments people want to watch. 3.1M channel views in 2025.">
   <meta property="og:image" content="https://hishamkhan1.github.io/assets/results/funnycom-2025-youtube-studio.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hishamkhan1.github.io/">
@@ -32,7 +32,7 @@
       </button>
       <nav id="nav-links" class="nav__links" aria-label="Main">
         <a href="#results">Results</a>
-        <a href="#data">Data</a>
+        <a href="#data">Data science</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#about">About</a>
@@ -50,11 +50,11 @@
       <div class="hero__glow" aria-hidden="true"></div>
       <div class="wrap hero__grid">
         <div class="hero__text">
-          <p class="eyebrow"><span class="dot"></span> Python · Data analytics · Automation · Computer vision</p>
-          <h1>I build <span class="grad">data-driven pipelines</span> that turn raw clips into videos people watch.</h1>
+          <p class="eyebrow"><span class="dot"></span> Data science · Machine learning · Python · Computer vision</p>
+          <h1>I use <span class="grad">data science and ML</span> to find the moments people want to watch.</h1>
           <p class="lead">
-            Hi, I'm Hisham. I write Python tools that automate video production and measure what works:
-            SQLite tracking, YouTube view analytics, A/B-tested formats, ranking models and cost analytics.
+            Hi, I'm Hisham. I build end-to-end data science pipelines in Python: ML models pull signals out of
+            raw audio, video and chat, a scoring model ranks what's worth making, and YouTube data measures how it did.
             My comedy channel, Funnycom, reached 3.1M views in 2025.
           </p>
           <div class="hero__cta">
@@ -63,7 +63,7 @@
           </div>
           <dl class="stats">
             <div><dt>3.1M</dt><dd>channel views, 2025</dd></div>
-            <div><dt>558K</dt><dd>hours watched</dd></div>
+            <div><dt>5</dt><dd>ML models in one pipeline</dd></div>
             <div><dt>170+</dt><dd>automated tests</dd></div>
           </dl>
         </div>
@@ -73,17 +73,16 @@
             <span></span><span></span><span></span>
             <p>~/funnycomm</p>
           </div>
-          <pre class="terminal__body"><code><span class="t-prompt">$</span> sqlite3 pipeline.db .tables
-<span class="t-dir">clip_index  clip_skip  event  existing_video</span>
-<span class="t-dir">kv  production  source  usage</span>
+          <pre class="terminal__body"><code><span class="t-prompt">$</span> cat pipeline.txt
+<span class="t-key">signals</span>  speech, laughter, faces, chat
+<span class="t-key">models</span>   <span class="t-dir">Whisper, CED, YuNet, OCR, NudeNet</span>
+<span class="t-key">rank</span>     crowd clusters + keep rates
+<span class="t-key">review</span>   a human approves every Short
+<span class="t-key">measure</span>  views per layout ↺
 
-<span class="t-prompt">$</span> cat how-i-build.txt
-<span class="t-key">collect</span> → <span class="t-key">analyze</span> → <span class="t-key">rank</span> → <span class="t-key">edit</span>
-   → <span class="t-key">review</span> → <span class="t-key">publish</span> → <span class="t-key">measure</span> ↺
-
-<span class="t-ok">✓</span> every clip, upload and event logged
-<span class="t-ok">✓</span> views tracked, formats A/B tested
-<span class="t-ok">✓</span> cost analytics + caps on paid APIs
+<span class="t-ok">✓</span> 5 ML models, run locally on CPU
+<span class="t-ok">✓</span> every clip and upload in SQLite
+<span class="t-ok">✓</span> square vs full-screen A/B test
 <span class="t-prompt">$</span> <span class="cursor" aria-hidden="true"></span></code></pre>
         </div>
       </div>
@@ -152,40 +151,40 @@
     <section class="section" id="data">
       <div class="wrap">
         <header class="section__head reveal">
-          <p class="kicker">How I use data</p>
-          <h2>Pipelines that measure and learn</h2>
-          <p class="muted">The analytics built into my tools: not just making videos, but deciding which ones to make and checking how they did.</p>
+          <p class="kicker">Data science in practice</p>
+          <h2>Pipelines that model, rank and measure</h2>
+          <p class="muted">How my tools turn raw video into data, model it and act on it. Everything here is in the code on GitHub.</p>
         </header>
         <div class="data-grid">
           <article class="data-card reveal">
-            <p class="data-card__tag">FunnyComm · signal detection</p>
-            <h3>Crowd-signal moments</h3>
-            <p>A 180-day local index of public clip metadata. When different viewers clip the same seconds of a stream, that cluster outranks one clip with lots of views.</p>
+            <p class="data-card__tag">FunnyComm · machine learning</p>
+            <h3>ML signal extraction</h3>
+            <p>Five models run locally on CPU: Whisper transcribes speech with word timings, a CED audio tagger scores laughter, screams and music, YuNet finds faces, OCR reads stream chat and NudeNet screens frames.</p>
           </article>
           <article class="data-card reveal">
-            <p class="data-card__tag">FunnyComm · YouTube Data API</p>
-            <h3>A/B-tested formats</h3>
-            <p>Two Short layouts take turns. The app pulls view counts for every upload and reports how many of each were made and their average views once public.</p>
+            <p class="data-card__tag">FunnyComm · signal processing</p>
+            <h3>Feature engineering</h3>
+            <p>Raw audio and video become features: loudness percentiles, spectral brightness, motion, face tracks, and bursts of laughing chat shifted back to the moment that caused them.</p>
+          </article>
+          <article class="data-card reveal">
+            <p class="data-card__tag">FunnyComm · clustering</p>
+            <h3>Crowd-signal clusters</h3>
+            <p>A 180-day index of public clip metadata. Clips of the same stream seconds are clustered, and a moment many different viewers clipped outranks one clip with lots of views.</p>
           </article>
           <article class="data-card reveal">
             <p class="data-card__tag">FunnyComm · ranking model</p>
-            <h3>Learned preferences</h3>
-            <p>Keep and skip rates by category and streamer from the review queue adjust every clip's ranking score. Manual star ratings always win.</p>
+            <h3>Scoring that learns</h3>
+            <p>A weighted score combines the signals. Keep rates from my review queue, by category and streamer, then adjust each clip's rank. Manual star ratings always win.</p>
           </article>
           <article class="data-card reveal">
-            <p class="data-card__tag">FunnyComm · SQLite</p>
-            <h3>Production database</h3>
-            <p>8 tables covering sources, productions, usage, skips, a clip index and an event log, with automatic backups and copy-then-verify file handling.</p>
+            <p class="data-card__tag">FunnyComm · YouTube Data API</p>
+            <h3>Layout A/B test</h3>
+            <p>Square and full-screen Shorts take turns. The app pulls every upload's view count and reports how many of each were made and their average views once public.</p>
           </article>
           <article class="data-card reveal">
-            <p class="data-card__tag">FunnyComm · deduplication</p>
-            <h3>Duplicate detection</h3>
-            <p>Audio fingerprints and SHA-256 hashes recognise the same moment even after re-encoding, cropping or re-clipping, so nothing is posted twice.</p>
-          </article>
-          <article class="data-card reveal">
-            <p class="data-card__tag">YouTube pipeline · Anime studio</p>
-            <h3>Cost analytics</h3>
-            <p>Per-model pricing logged for every OpenAI text, image and transcription call, plus free pre-run estimates and hard spend caps before any paid run.</p>
+            <p class="data-card__tag">SQLite · hashing · cost tracking</p>
+            <h3>Data engineering</h3>
+            <p>An 8-table SQLite database with an event log and automatic backups. Audio fingerprints and SHA-256 hashes block duplicate moments, and every paid API call is priced and capped.</p>
           </article>
         </div>
       </div>
@@ -211,13 +210,13 @@
               <h3>FunnyComm Twitch Pipeline</h3>
               <p class="card__tagline">Finds the funniest Twitch moments and turns them into reviewed, ready-to-post YouTube Shorts and compilations.</p>
               <ul class="card__points">
-                <li>Ranks clips with crowd signals, laughter detection, transcripts and stream-chat reading</li>
+                <li>Five ML models extract speech, laughter, faces and chat, then crowd-signal clusters and a scoring model rank every clip</li>
                 <li>A/B tests two Short layouts and tracks each upload's views through the YouTube Data API</li>
                 <li>Learns from review decisions. SQLite history plus audio fingerprints block duplicate moments</li>
                 <li>Safety screening and a review queue, then scheduled upload after approval</li>
               </ul>
               <ul class="tags" aria-label="Technologies">
-                <li>Python</li><li>Twitch Helix API</li><li>YouTube Data API</li><li>OAuth 2.0</li><li>faster-whisper</li><li>OpenCV</li><li>ONNX</li><li>SQLite</li><li>Tkinter</li>
+                <li>Python</li><li>NumPy</li><li>faster-whisper</li><li>sherpa-onnx</li><li>OpenCV</li><li>ONNX Runtime</li><li>SQLite</li><li>YouTube Data API</li><li>Twitch Helix API</li>
               </ul>
               <div class="card__links">
                 <a class="btn btn--sm btn--primary" href="https://github.com/HishamKhan1/funnycomm-twitch-pipeline" target="_blank" rel="noopener">View code ↗</a>
@@ -306,20 +305,20 @@
         </header>
         <div class="skills">
           <div class="skill skill--lead reveal">
-            <h3><span class="skill__icon" aria-hidden="true">∑</span>Data &amp; analytics</h3>
-            <ul class="tags"><li>SQL / SQLite</li><li>YouTube Studio analytics</li><li>KPI tracking</li><li>A/B testing</li><li>Ranking &amp; scoring</li><li>Cost analytics</li><li>Data modeling</li><li>NumPy</li></ul>
+            <h3><span class="skill__icon" aria-hidden="true">∑</span>Data science &amp; ML</h3>
+            <ul class="tags"><li>Python</li><li>NumPy</li><li>ML inference (ONNX)</li><li>Feature engineering</li><li>Clustering</li><li>Ranking &amp; scoring</li><li>A/B testing</li><li>Signal processing</li><li>Computer vision</li></ul>
           </div>
           <div class="skill reveal">
-            <h3><span class="skill__icon" aria-hidden="true">{ }</span>Languages</h3>
-            <ul class="tags"><li>Python</li><li>SQL</li><li>JavaScript</li><li>HTML &amp; CSS</li><li>C#</li><li>PowerShell</li></ul>
+            <h3><span class="skill__icon" aria-hidden="true">↗</span>Data &amp; analytics</h3>
+            <ul class="tags"><li>SQL / SQLite</li><li>Data modeling</li><li>YouTube Studio analytics</li><li>KPI tracking</li><li>Cost analytics</li></ul>
           </div>
           <div class="skill reveal">
-            <h3><span class="skill__icon" aria-hidden="true">✦</span>AI, video &amp; audio</h3>
-            <ul class="tags"><li>OpenAI API</li><li>ElevenLabs</li><li>FFmpeg</li><li>OpenCV</li><li>MediaPipe</li><li>faster-whisper</li><li>sherpa-onnx</li></ul>
+            <h3><span class="skill__icon" aria-hidden="true">✦</span>Models &amp; media</h3>
+            <ul class="tags"><li>faster-whisper</li><li>sherpa-onnx</li><li>OpenCV</li><li>MediaPipe</li><li>OpenAI API</li><li>ElevenLabs</li><li>FFmpeg</li></ul>
           </div>
           <div class="skill reveal">
-            <h3><span class="skill__icon" aria-hidden="true">⚙</span>APIs &amp; engineering</h3>
-            <ul class="tags"><li>YouTube Data API</li><li>Twitch Helix API</li><li>OAuth 2.0</li><li>Tkinter</li><li>unittest</li><li>GitHub Actions</li><li>Git</li></ul>
+            <h3><span class="skill__icon" aria-hidden="true">⚙</span>Languages &amp; tools</h3>
+            <ul class="tags"><li>SQL</li><li>JavaScript</li><li>C#</li><li>PowerShell</li><li>YouTube Data API</li><li>Twitch Helix API</li><li>unittest</li><li>GitHub Actions</li><li>Git</li></ul>
           </div>
         </div>
       </div>
@@ -333,16 +332,18 @@
         </div>
         <div class="about__text reveal">
           <p class="kicker">About</p>
-          <h2>Data first, then automation</h2>
+          <h2>Data science, tested on my own channel</h2>
           <p>
-            I run Funnycom, a comedy channel that reached 3.1M views and 558K hours of watch time in 2025.
-            Reading its analytics showed me where growth comes from: a few breakout videos, and a baseline that only rises
-            with consistent output. So I build tools that produce that output and measure every step of it.
+            I'm in data science, and my own channel is where I put it to work. Funnycom, the comedy channel I run,
+            reached 3.1M views and 558K hours of watch time in 2025. Its analytics showed where growth comes from:
+            a few breakout videos, and a baseline that only rises with consistent output. So I build pipelines that turn
+            raw streams into data, model which moments are worth posting, and measure how each upload performs.
           </p>
           <p>
-            My pipelines log every clip, upload and API call to a database, track views, A/B test formats and learn from
-            review decisions. They also keep the unglamorous safeguards: hard cost limits, retries that never double-bill,
-            resumable runs, test suites, and a human review before anything is published.
+            Under the hood that means ML models for speech, audio, faces and on-screen text, a scoring model that learns
+            from my review decisions, an A/B test of Short layouts, and a SQLite database that logs every clip, upload and
+            API call. They keep the unglamorous safeguards too: hard cost limits, retries that never double-bill, test suites,
+            and a human review before anything is published.
           </p>
           <div class="hero__cta">
             <a class="btn btn--primary" href="https://github.com/HishamKhan1" target="_blank" rel="noopener">Follow me on GitHub ↗</a>
